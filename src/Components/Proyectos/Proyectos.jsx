@@ -9,7 +9,7 @@ export default function Proyectos() {
       id: 1,
       name: 'Caja Seca Industrial',
       type: 'Caja Seca',
-      image: '/carroceria1.jpg',
+      image: 'public/Rampa1.jpeg',
       description: 'Sistema de almacenamiento hermético de última generación, diseñado para mantener condiciones óptimas de humedad y temperatura en ambientes industriales.',
       specs: [
         'Material: Acero galvanizado 2mm',
@@ -24,7 +24,7 @@ export default function Proyectos() {
       id: 2,
       name: 'Remolque de Carga',
       type: 'Remolque',
-      image: '/carroceria2.jpg',
+      image: 'public/Estaquita1.jpeg',
       description: 'Remolque de alta resistencia con sistemas de seguridad avanzados, ideal para transporte de carga pesada en terrenos diversos.',
       specs: [
         'Capacidad de carga: 10 toneladas',
@@ -39,7 +39,7 @@ export default function Proyectos() {
       id: 3,
       name: 'Sistema de Distribución',
       type: 'Distribución',
-      image: '/carroceria3.jpg',
+      image: 'public/CajaSeca1.jpeg',
       description: 'Solución integral de distribución y logística con tecnología de rastreo en tiempo real y gestión automatizada de inventario.',
       specs: [
         'Rastreo GPS en tiempo real',
