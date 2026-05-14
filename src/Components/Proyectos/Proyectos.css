@@ -9,7 +9,7 @@
 }
 
 .proyectos-container {
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 0 auto;
 }
 
@@ -41,7 +41,7 @@
 
 .proyectos-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(320px, 1fr));
   gap: 30px;
   margin-bottom: 40px;
 }
@@ -75,7 +75,7 @@
 .proyecto-image-container {
   position: relative;
   width: 100%;
-  height: 280px;
+  height: 360px;
   overflow: hidden;
   background: #101822;
 }
@@ -121,19 +121,20 @@
    ======================================== */
 
 .proyecto-content {
-  padding: 25px;
+  padding: 30px;
   flex-grow: 1;
+  min-height: 220px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
 .proyecto-name {
-  font-size: 1.4rem;
+  font-size: 1.6rem;
   font-weight: 700;
   color: #f4f7ff;
-  margin: 0 0 8px 0;
-  line-height: 1.3;
+  margin: 0 0 10px 0;
+  line-height: 1.2;
 }
 
 .proyecto-type {
