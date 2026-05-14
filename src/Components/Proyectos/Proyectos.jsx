@@ -117,6 +117,14 @@ export default function Proyectos() {
               <span className="modal-type">{selectedProject.type}</span>
             </div>
 
+            <div className="modal-image-container">
+              <img
+                src={selectedProject.image}
+                alt={selectedProject.name}
+                className="modal-image"
+              />
+            </div>
+
             <p className="modal-description">
               {selectedProject.description}
             </p>
