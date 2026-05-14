@@ -20,11 +20,11 @@ const App = () => {
       {/* Nosotros */}
       <Nosotros />
 
+    {/* Proyectos */}
+      <Proyectos />
+
       {/* Galería */}
       <Galeria />
-
-      {/* Proyectos */}
-      <Proyectos />
 
       {/* Contacto */}
       <Contacto />

@@ -22,10 +22,9 @@ const Inicio = () => {
     <section id="inicio" className="hero" aria-label="Hero institucional Grupo Fraxera">
       <div className="hero-content">
         <span className="hero-eyebrow">Soluciones industriales para transporte de carga</span>
-        <h1>Fabricamos carrocerías y cajas de tráiler con calidad y precisión</h1>
+        <h1>Experto en transporte de carga</h1>
         <p>
-          En Grupo Fraxera nos especializamos en el ensamble y fabricación de estructuras para transporte,
-          ofreciendo productos resistentes, funcionales y adaptados a las necesidades de cada cliente.
+          Desarrollamos soluciones tecnicas e integrales para el transporte pesado combinando ingenieria y robustez industrial
         </p>
         <div className="hero-actions">
           <a href="#proyectos" className="hero-button button-proyectos">
