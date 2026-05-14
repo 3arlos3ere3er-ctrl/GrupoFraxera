@@ -4,7 +4,7 @@ import "./Galeria.css";
 function Galeria() {
   const [selectedImage, setSelectedImage] = useState(null);
   const imagenes = [
-    { src: "/carroceria1.jpg", categoria: "Carrocerías" },
+    { src: "public/carroceria1.jpg", categoria: "Carrocerías" },
     { src: "/carroceria2.jpg", categoria: "Trailers" },
     { src: "/carroceria3.jpg", categoria: "Procesos" },
     { src: "/carroceria4.jpg", categoria: "Instalaciones" },

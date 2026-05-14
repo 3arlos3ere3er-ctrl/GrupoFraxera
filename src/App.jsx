@@ -7,6 +7,7 @@ import Proyectos from './Components/Proyectos/Proyectos'
 import Galeria from './Components/Galeria/Galeria'
 import Contacto from './Components/Contacto/Contacto'
 
+
 const App = () => {
   return (
     <div className='container'>
@@ -19,17 +20,18 @@ const App = () => {
       {/* Nosotros */}
       <Nosotros />
 
+    {/* Proyectos */}
+      <Proyectos />
+
       {/* Galería */}
       <Galeria />
-
-      {/* Proyectos */}
-      <Proyectos />
 
       {/* Contacto */}
       <Contacto />
 
       {/* Footer */}
       <Footer />
+      {/*catalogo*/}
     </div>
   )
 }
