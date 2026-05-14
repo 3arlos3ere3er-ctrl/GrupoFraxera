@@ -178,8 +178,9 @@
   background: #0f1819;
   border-radius: 16px;
   width: 100%;
-  max-width: 600px;
+  max-width: 1000px;
   max-height: 90vh;
+  overflow-x: hidden;
   overflow-y: auto;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
   border: 1px solid rgba(125, 195, 255, 0.15);
