@@ -3,6 +3,7 @@ import './Proyectos.css';
 
 export default function Proyectos() {
   const [selectedProject, setSelectedProject] = useState(null);
+  const [carouselIndex, setCarouselIndex] = useState(0);
 
   const projectsData = [
     {
@@ -10,6 +11,7 @@ export default function Proyectos() {
       name: 'Caja Seca Industrial',
       type: 'Caja Seca',
       image: '/carroceria1.jpg',
+      images: ['/carroceria1.jpg', '/carroceria4.jpg', '/carroceria5.jpg'],
       description: 'Sistema de almacenamiento hermético de última generación, diseñado para mantener condiciones óptimas de humedad y temperatura en ambientes industriales.',
       specs: [
         'Material: Acero galvanizado 2mm',
@@ -25,6 +27,7 @@ export default function Proyectos() {
       name: 'Remolque de Carga',
       type: 'Remolque',
       image: '/carroceria2.jpg',
+      images: ['/carroceria2.jpg', '/carroceria3.jpg', '/carroceria4.jpg'],
       description: 'Remolque de alta resistencia con sistemas de seguridad avanzados, ideal para transporte de carga pesada en terrenos diversos.',
       specs: [
         'Capacidad de carga: 10 toneladas',
@@ -40,6 +43,7 @@ export default function Proyectos() {
       name: 'Sistema de Distribución',
       type: 'Distribución',
       image: '/carroceria3.jpg',
+      images: ['/carroceria3.jpg', '/carroceria5.jpg', '/carroceria1.jpg'],
       description: 'Solución integral de distribución y logística con tecnología de rastreo en tiempo real y gestión automatizada de inventario.',
       specs: [
         'Rastreo GPS en tiempo real',
@@ -54,10 +58,26 @@ export default function Proyectos() {
 
   const handleCardClick = (project) => {
     setSelectedProject(project);
+    setCarouselIndex(0);
   };
 
   const handleCloseModal = () => {
     setSelectedProject(null);
+    setCarouselIndex(0);
+  };
+
+  const handlePrevImage = () => {
+    if (!selectedProject?.images) return;
+    setCarouselIndex((current) =>
+      (current - 1 + selectedProject.images.length) % selectedProject.images.length
+    );
+  };
+
+  const handleNextImage = () => {
+    if (!selectedProject?.images) return;
+    setCarouselIndex((current) =>
+      (current + 1) % selectedProject.images.length
+    );
   };
 
   const handleBackdropClick = (e) => {
@@ -116,6 +136,53 @@ export default function Proyectos() {
               <h2>{selectedProject.name}</h2>
               <span className="modal-type">{selectedProject.type}</span>
             </div>
+
+            {selectedProject.images && selectedProject.images.length > 0 && (
+              <div className="modal-carousel">
+                <div className="carousel-image-wrapper">
+                  <img
+                    src={selectedProject.images[carouselIndex]}
+                    alt={`${selectedProject.name} imagen ${carouselIndex + 1}`}
+                  />
+                </div>
+
+                <div className="carousel-controls">
+                  <button
+                    type="button"
+                    className="carousel-nav-btn"
+                    onClick={handlePrevImage}
+                    aria-label="Imagen anterior"
+                  >
+                    ‹
+                  </button>
+                  <span>
+                    {carouselIndex + 1} / {selectedProject.images.length}
+                  </span>
+                  <button
+                    type="button"
+                    className="carousel-nav-btn"
+                    onClick={handleNextImage}
+                    aria-label="Siguiente imagen"
+                  >
+                    ›
+                  </button>
+                </div>
+
+                <div className="carousel-thumbs">
+                  {selectedProject.images.map((image, index) => (
+                    <button
+                      key={image + index}
+                      type="button"
+                      className={`carousel-thumb ${index === carouselIndex ? 'active' : ''}`}
+                      onClick={() => setCarouselIndex(index)}
+                      aria-label={`Seleccionar imagen ${index + 1}`}
+                    >
+                      <img src={image} alt={`${selectedProject.name} miniatura ${index + 1}`} />
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
 
             <p className="modal-description">
               {selectedProject.description}
